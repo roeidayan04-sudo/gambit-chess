@@ -1,0 +1,6 @@
+node_modules/
+dist/
+tools/.cache/shots/
+tools/.cache/*.log
+tools/.cache/eval-*.json
+tools/.cache/todo.json
